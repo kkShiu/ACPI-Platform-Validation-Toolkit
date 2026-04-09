@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+
+# Tool output
+logs/*
+!logs/.gitkeep
+report/acpi-run-comparison.md
+
+# Editor
+.vscode/
+.idea/
